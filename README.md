@@ -1,21 +1,30 @@
 # Splunk SOC Cybersecurity Project
 
 ## Project Overview
-This academic cybersecurity project focuses on Security Operations Center (SOC) activities using Splunk.
 
-The project explores security monitoring, log analysis, threat detection, and incident investigation in a simulated SOC environment.
+This repository documents my independent cybersecurity
+learning project focused on Security Operations Center
+(SOC) operations using Splunk.
 
-## Tools and Technologies
+## Project Goals
+
+- Build a hands-on SOC practice environment.
+- Practice security log analysis using Splunk.
+- Learn security monitoring and threat detection.
+- Investigate simulated security events.
+- Document findings and technical skills.
+
+## Tools
+
 - Splunk
-- Security Information and Event Management (SIEM)
-- Log Analysis
-- Security Monitoring
+- Windows
+- PowerShell
+- GitHub
 
-## Project Objectives
-- Understand SOC operations and workflows.
-- Analyze security events using Splunk.
-- Practice security monitoring and investigation.
-- Develop hands-on cybersecurity skills.
+## Project Status
 
-## Project Type
-Academic Cybersecurity Project
+In Progress
+
+## Author
+
+Fiza Vohra
